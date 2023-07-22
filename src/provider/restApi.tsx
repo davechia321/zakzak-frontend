@@ -7,10 +7,9 @@ export const restApi = {
     pay: async (email: string, amount: number) => {
         try {
             let res = await axios.post('/api/zakzak/pay', { email, amount })
-
-            console.log(res.data)
+            return res.data
         } catch (err: any) {
-            console.log(err.message)
+            return { state: "failure", message: err.message }
         }
     }
 }
