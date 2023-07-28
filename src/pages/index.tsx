@@ -37,7 +37,7 @@ export const Home = () => {
                 <div className='h-40 bg-white text-black'>
                   <input type='text' value={userEmail}
                     placeholder='Please input Email'
-                    className='default-input h-full text-15 px-10'
+                    className='default-input h-full w-full text-15 px-10'
                     onChange={({ target }: any) => { setUserEmail(target.value) }}
                   />
                 </div>
